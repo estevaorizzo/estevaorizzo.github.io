@@ -152,6 +152,10 @@
       "sha256": "91dd7a4a78f7c0b8daf2f5a6775ff592e1fca1d94e9a47086dd5ca6924d5f15e",
       "bytes": 20401
     },
+    "assets/pagina.c73d6c56bce3.css": {
+      "sha256": "c73d6c56bce376321401280fa49700fddb592ba25f70275ce44fc91e8190e4e4",
+      "bytes": 25888
+    },
     "assets/pagina.ecba7a270ecc.css": {
       "sha256": "ecba7a270ecc734feb789e9fa14595e89df4092dc92ccf87949e3ad0510886f8",
       "bytes": 22610
@@ -237,7 +241,7 @@
       "bytes": 9975
     },
     "index.html": {
-      "sha256": "bd55b42f063c418e013dc70a77f1c1e1b2c44648c99ff59bc2a57eb3fd1db85f",
+      "sha256": "0aff9dc7acde588e1db63a6904e6628ee1bc0533d030c878e831012acd05c1d4",
       "bytes": 31803
     },
     "index.md": {
