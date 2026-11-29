@@ -80,6 +80,10 @@
       "sha256": "8d495668f54475806dd89f35252b13a0a0d0a1b9326eb9c1b00aba0640c08922",
       "bytes": 6596
     },
+    "assets/fluxo-investimento.7f6ff8ccf626.js": {
+      "sha256": "7f6ff8ccf626732b0ef9d2523af41f20666d603e805554b616507f0509d30bcb",
+      "bytes": 9237
+    },
     "assets/honda.1d8a2cef168b.webp": {
       "sha256": "1d8a2cef168be44e16433353a560471682f141fb6412dc652aabdf57961dead8",
       "bytes": 12748
@@ -100,6 +104,10 @@
       "sha256": "81cae1bb611c559d7163ae39f64e3993a175ebf1e2e7043aa216a52bbb1d2701",
       "bytes": 3142
     },
+    "assets/medicao.8308d03dbb46.js": {
+      "sha256": "8308d03dbb4627b5450ea1b00fc2735a085aac399c9e12f8e55999e9dbd475a4",
+      "bytes": 3676
+    },
     "assets/medicao.9d34d02ee15d.js": {
       "sha256": "9d34d02ee15d5713ea589387ec40b7ab8e1337fded8209fdc77ca32b9c9e8133",
       "bytes": 3518
@@ -115,6 +123,10 @@
     "assets/novartis.fcd00bc76065.webp": {
       "sha256": "fcd00bc76065ba000b73ac154827ea6a3b81d4ae3a3703d7c9dea9a879ec47b1",
       "bytes": 2580
+    },
+    "assets/pagina-motion.56680ab5dff8.js": {
+      "sha256": "56680ab5dff88c128fbff0148ee717cb77581a7ca1bbbf9bf3d1e2b876dc1f7f",
+      "bytes": 2632
     },
     "assets/pagina-motion.a646057cb91d.js": {
       "sha256": "a646057cb91daeb1624197a624e909573f89e57993a79f2fcf4842ac61b6e064",
@@ -143,6 +155,10 @@
     "assets/pagina.ecba7a270ecc.css": {
       "sha256": "ecba7a270ecc734feb789e9fa14595e89df4092dc92ccf87949e3ad0510886f8",
       "bytes": 22610
+    },
+    "assets/pagina.f58b83969ebb.css": {
+      "sha256": "f58b83969ebb085d9e4bfd1633307a7ed589034a07758b78181160be7592c218",
+      "bytes": 25848
     },
     "assets/plateia-ampla-mobile.6567b7dec1cf.webp": {
       "sha256": "6567b7dec1cf907aa0c2427f9df4335eae67300752ae40c144d58b3a704d50a6",
@@ -221,8 +237,8 @@
       "bytes": 9975
     },
     "index.html": {
-      "sha256": "9cd8e6a8cdf6ce82d63436a306315dbf4237d512305cd7c83c60ff00d11b2505",
-      "bytes": 31798
+      "sha256": "bd55b42f063c418e013dc70a77f1c1e1b2c44648c99ff59bc2a57eb3fd1db85f",
+      "bytes": 31803
     },
     "index.md": {
       "sha256": "53434dee3b307f33b3f7dd44d7c097147085422863c4a29aabf20f16ec147ea3",
